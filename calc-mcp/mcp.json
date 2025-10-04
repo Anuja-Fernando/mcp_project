@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "add_server": {
+      "command": "python",
+      "args": ["mcp_servers/add_server.py"]
+    },
+    "sub_server": {
+      "command": "python",
+      "args": ["mcp_servers/sub_server.py"]
+    },
+    "mul_server": {
+      "command": "python",
+      "args": ["mcp_servers/mul_server.py"]
+    },
+    "div_server": {
+      "command": "python",
+      "args": ["mcp_servers/div_server.py"]
+    }
+  }
+}
